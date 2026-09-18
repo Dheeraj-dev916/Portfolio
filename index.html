@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dheeraj Kumar | Software Engineer, AI Developer & 3D Designer</title>
+  <meta name="description" content="Portfolio of Dheeraj Kumar — Computer Science student at Sukkur IBA University, Full-Stack Developer, AI Solutions Specialist, and 3D Maya Artist. Bridging DSA with creative 3D design.">
+  <meta name="keywords" content="Dheeraj Kumar, Software Engineer, React, Flask, Python, Java DSA, Autodesk Maya, AI Travel Buddy, AI Legal Assistant, Portfolio">
+  <meta name="author" content="Dheeraj Kumar">
+
+  <!-- OpenGraph Meta Tags -->
+  <meta property="og:title" content="Dheeraj Kumar | Software Engineer & 3D Designer">
+  <meta property="og:description" content="Where Code Meets Creative 3D & UI Design. Explore projects in Full-Stack, AI, and 3D Modeling.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-mode">
+  <!-- Custom Glow Cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- Interactive Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Ambient Light Orbs -->
+  <div class="ambient-light light-1"></div>
+  <div class="ambient-light light-2"></div>
+  <div class="ambient-light light-3"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Dheeraj Kumar Home">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">Dheeraj</span>
+        <span class="logo-dot">.</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#creative" class="nav-link">3D &amp; Design</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#certifications" class="nav-link">Honors</a></li>
+          <li><a href="#terminal" class="nav-link">Terminal</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="sound-toggle" class="icon-btn" aria-label="Toggle Sound Effects" title="Sound Effects">
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary nav-cta">
+          <span>Let's Talk</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="status-pill animate-fade-in">
+            <span class="status-dot"></span>
+            <span class="status-text">Available for High-Impact Roles & Internships</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text text-glow">Dheeraj Kumar</span><br>
+            <span class="hero-subtitle-prefix">I engineer </span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="typewriter-cursor">|</span>
+          </h1>
+
+          <p class="hero-description">
+            Computer Science scholar at <strong>Sukkur IBA University</strong> with a unique duality:
+            crafting the high-performance <em>"brains"</em> with <strong>Java (DSA), Python, React & Flask</strong>,
+            while shaping the visual <em>"beauty"</em> in <strong>Autodesk Maya 3D & UI/UX</strong>.
+          </p>
+
+          <!-- Brains vs Beauty Interactive Duality Switch -->
+          <div class="duality-card glass-panel">
+            <div class="duality-header">
+              <span class="duality-title"><i class="fa-solid fa-bolt"></i> Interactive Dual Lens</span>
+              <div class="toggle-pill-group">
+                <button class="duality-btn active" id="btn-brains" data-mode="brains">
+                  <i class="fa-solid fa-microchip"></i> The Brains (Code)
+                </button>
+                <button class="duality-btn" id="btn-beauty" data-mode="beauty">
+                  <i class="fa-solid fa-wand-magic-sparkles"></i> The Beauty (Design)
+                </button>
+              </div>
+            </div>
+            <div class="duality-body" id="duality-content">
+              <div class="duality-badge-list brains-view">
+                <span class="badge"><i class="fa-brands fa-java"></i> Java (DSA)</span>
+                <span class="badge"><i class="fa-brands fa-python"></i> Python & Flask</span>
+                <span class="badge"><i class="fa-solid fa-robot"></i> AI Research Agents</span>
+                <span class="badge"><i class="fa-solid fa-database"></i> SQL / MongoDB</span>
+                <span class="badge"><i class="fa-solid fa-gauge-high"></i> REST APIs &lt;2s</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary btn-glow">
+              <span>Explore My Work</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="https://github.com/Dheeraj-dev916" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/dheeraj-kumar-31966b375" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-solid fa-download"></i>
+              <span>Get Resume</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual / 3D Avatar Card -->
+        <div class="hero-visual">
+          <div class="hero-avatar-wrapper tilt-card" id="hero-card">
+            <div class="avatar-glow-ring"></div>
+            <div class="avatar-frame">
+              <img src="assets/images/hero_avatar.jpg" alt="Dheeraj Kumar - Software Engineer and 3D Designer" class="avatar-img" loading="eager">
+              <div class="avatar-overlay"></div>
+            </div>
+
+            <!-- Floating Tech Badges -->
+            <div class="floating-badge badge-top-left float-slow">
+              <div class="badge-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="badge-text">
+                <span class="label">Education</span>
+                <span class="val">CS @ Sukkur IBA '27</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-right float-medium">
+              <div class="badge-icon glow-cyan"><i class="fa-solid fa-award"></i></div>
+              <div class="badge-text">
+                <span class="label">SEEF Scholar</span>
+                <span class="val">Prime Minister's Laptop Award</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-top-right float-fast">
+              <div class="badge-icon glow-purple"><i class="fa-solid fa-cubes"></i></div>
+              <div class="badge-text">
+                <span class="label">3D Specialist</span>
+                <span class="val">Autodesk Maya Certified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Strip -->
+      <div class="metrics-strip">
+        <div class="container metrics-grid">
+          <div class="metric-item">
+            <div class="metric-val" data-target="3.30" data-decimal="2">0.00</div>
+            <div class="metric-label">Sukkur IBA CGPA</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-val" data-target="80" data-suffix="%">0%</div>
+            <div class="metric-label">DIT (Distinction)</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-val" data-target="50" data-suffix="+">0+</div>
+            <div class="metric-label">Page AI Contract NLP</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-val" data-target="2" data-prefix="<" data-suffix="s">&lt;0s</div>
+            <div class="metric-label">API Latency Optimization</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-val" data-target="100" data-suffix="%">0%</div>
+            <div class="metric-label">Merit Scholarship</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-tag"><i class="fa-solid fa-user-astronaut"></i> The Developer Identity</div>
+        <h2 class="section-title">Bridging High-Performance Code with <span class="gradient-text">Visual Artistry</span></h2>
+        
+        <div class="about-grid">
+          <div class="about-card glass-panel tilt-card">
+            <div class="about-card-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>Why I am Different</h3>
+            <p>
+              Most engineers focus strictly on code, and most designers focus solely on aesthetics. <strong>I live at the intersection.</strong> 
+            </p>
+            <p>
+              With a disciplined foundation in <strong>Data Structures & Algorithms (DSA)</strong> in Java and C++, I build scalable, robust software architecture. Concurrently, with mastery in <strong>Autodesk Maya</strong>, <strong>Figma</strong>, and <strong>modern CSS</strong>, I craft user experiences that are visually breathtaking.
+            </p>
+            <div class="card-pills">
+              <span><i class="fa-solid fa-check"></i> Algorithmic Rigor</span>
+              <span><i class="fa-solid fa-check"></i> 3D Topology & Assets</span>
+              <span><i class="fa-solid fa-check"></i> AI Agent Workflows</span>
+            </div>
+          </div>
+
+          <div class="about-card glass-panel tilt-card">
+            <div class="about-card-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+            <h3>My Tech Evolution</h3>
+            <p>
+              My journey sparked with a <strong>Diploma in Information Technology (DIT)</strong> in 2021 (graduating with 80%), building deep fundamentals in database systems, OOP, and computing infrastructure.
+            </p>
+            <p>
+              Today, as a <strong>B.S. Computer Science student at Sukkur IBA University ('27)</strong>, I have expanded into autonomous AI systems at <strong>Flowmingo AI</strong>, corporate web solutions at <strong>Yasoob Consulting</strong>, and modern full-stack web applications.
+            </p>
+            <div class="card-pills">
+              <span><i class="fa-solid fa-award"></i> SEEF Scholarship</span>
+              <span><i class="fa-solid fa-laptop-code"></i> PM Laptop Recipient</span>
+              <span><i class="fa-solid fa-certificate"></i> C1 Advanced English</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Arsenal Section -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-tag"><i class="fa-solid fa-layer-group"></i> Technical Arsenal</div>
+        <h2 class="section-title">Core Competencies & <span class="gradient-text">Mastered Tools</span></h2>
+        
+        <!-- Skill Filters -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Skills</button>
+          <button class="filter-btn" data-filter="lang">Languages & DSA</button>
+          <button class="filter-btn" data-filter="web">Web & Full-Stack</button>
+          <button class="filter-btn" data-filter="3d">3D & Creative</button>
+          <button class="filter-btn" data-filter="ai">AI & Cloud Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Item: Java -->
+          <div class="skill-card glass-panel" data-category="lang">
+            <div class="skill-icon-wrap java-glow"><i class="fa-brands fa-java"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>Java (DSA)</h4>
+                <span class="skill-level">Advanced</span>
+              </div>
+              <p>Data Structures, Algorithms, OOP, Memory Optimization</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 92%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: Python -->
+          <div class="skill-card glass-panel" data-category="lang">
+            <div class="skill-icon-wrap python-glow"><i class="fa-brands fa-python"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>Python</h4>
+                <span class="skill-level">Advanced</span>
+              </div>
+              <p>Flask, PyTest, NLP Scripts, Automation, Data Analytics</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 90%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: JavaScript -->
+          <div class="skill-card glass-panel" data-category="web">
+            <div class="skill-icon-wrap js-glow"><i class="fa-brands fa-js"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>JavaScript (ES6+)</h4>
+                <span class="skill-level">Advanced</span>
+              </div>
+              <p>Modern Async/Await, Canvas API, DOM Engineering</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 88%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: React -->
+          <div class="skill-card glass-panel" data-category="web">
+            <div class="skill-icon-wrap react-glow"><i class="fa-brands fa-react"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>React.js</h4>
+                <span class="skill-level">Proficient</span>
+              </div>
+              <p>Component Architecture, Hooks, State Management, SPAs</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 86%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: Autodesk Maya -->
+          <div class="skill-card glass-panel" data-category="3d">
+            <div class="skill-icon-wrap maya-glow"><i class="fa-solid fa-cube"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>Autodesk Maya</h4>
+                <span class="skill-level">Specialist</span>
+              </div>
+              <p>3D Asset Modeling, Topology, UV Mapping, Game Design</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 89%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: Flask & REST APIs -->
+          <div class="skill-card glass-panel" data-category="web">
+            <div class="skill-icon-wrap flask-glow"><i class="fa-solid fa-pepper-hot"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>Flask & REST APIs</h4>
+                <span class="skill-level">Proficient</span>
+              </div>
+              <p>Backend routing, JSON endpoints, Sub-2s latency tuning</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 85%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: C & C++ -->
+          <div class="skill-card glass-panel" data-category="lang">
+            <div class="skill-icon-wrap c-glow"><i class="fa-solid fa-code"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>C / C++</h4>
+                <span class="skill-level">Proficient</span>
+              </div>
+              <p>Low-level concepts, pointers, computational problem solving</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 82%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: AI Agents & Workflows -->
+          <div class="skill-card glass-panel" data-category="ai">
+            <div class="skill-icon-wrap ai-glow"><i class="fa-solid fa-network-wired"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>AI Agents & Prompting</h4>
+                <span class="skill-level">Specialist</span>
+              </div>
+              <p>MS Applied Skills, Autonomous Research Agents, Chaining</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 90%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: UI/UX & Figma -->
+          <div class="skill-card glass-panel" data-category="3d">
+            <div class="skill-icon-wrap figma-glow"><i class="fa-brands fa-figma"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>Figma & Adobe Suite</h4>
+                <span class="skill-level">Proficient</span>
+              </div>
+              <p>Wireframing, High-fidelity Mockups, Photoshop, Illustrator</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 87%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: Database & SQL -->
+          <div class="skill-card glass-panel" data-category="web">
+            <div class="skill-icon-wrap db-glow"><i class="fa-solid fa-database"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>SQL & MongoDB</h4>
+                <span class="skill-level">Proficient</span>
+              </div>
+              <p>Relational schemas, NoSQL documents, query optimization</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 84%"></div></div>
+            </div>
+          </div>
+
+          <!-- Item: Linux & Git -->
+          <div class="skill-card glass-panel" data-category="ai">
+            <div class="skill-icon-wrap git-glow"><i class="fa-brands fa-git-alt"></i></div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h4>Git / Linux / Jest</h4>
+                <span class="skill-level">Proficient</span>
+              </div>
+              <p>Branching, CI/CD basics, unit testing, WCAG accessibility</p>
+              <div class="skill-progress-bar"><div class="skill-fill" style="width: 88%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-tag"><i class="fa-solid fa-flask"></i> Showcase</div>
+        <h2 class="section-title">Engineered Works & <span class="gradient-text">Interactive Projects</span></h2>
+        
+        <div class="project-filters">
+          <button class="proj-filter-btn active" data-proj="all">All Projects (10)</button>
+          <button class="proj-filter-btn" data-proj="ai">AI & Machine Learning</button>
+          <button class="proj-filter-btn" data-proj="web">Full-Stack & Web</button>
+          <button class="proj-filter-btn" data-proj="sys">DSA & Core Systems</button>
+          <button class="proj-filter-btn" data-proj="3d">3D & Creative</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Ustaad-AI -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="ai">
+            <div class="project-img-box">
+              <img src="assets/images/ustaad_ai.jpg" alt="Ustaad-AI Learning Platform" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Gemini AI</span>
+                <span class="tag-badge"><i class="fa-solid fa-video"></i> Daily.co Live</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('ustaad')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">EdTech AI Platform</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Ustaad-AI</h3>
+              <p class="project-desc">
+                AI-assisted learning platform featuring live Daily.co classrooms, Gemini-powered lecture note generation, auto-graded quizzes, and an Urdu-first kids learning zone with TTS and interactive chatbots.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> Live Daily.co video integration with real-time AI transcription & notes.</li>
+                <li><i class="fa-solid fa-angle-right"></i> Urdu language chatbot with text-to-speech for kids education.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Next.js</span>
+                <span>TypeScript</span>
+                <span>Gemini API</span>
+                <span>Daily.co</span>
+                <span>MongoDB</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('ustaad')">Case Study</button>
+                <a href="https://github.com/Dheeraj-dev916/Ustaad-AI" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: AI Travel Buddy -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="ai">
+            <div class="project-img-box">
+              <img src="assets/images/travel_buddy.jpg" alt="AI Travel Buddy Application" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-bolt"></i> &lt; 2s Latency</span>
+                <span class="tag-badge"><i class="fa-solid fa-map-location-dot"></i> Live Maps</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('travel')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">Full-Stack AI Utility</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">AI Travel Buddy</h3>
+              <p class="project-desc">
+                Real-time utility application engineered for tourists to instantly locate emergency hospitals, transit stations, and essential urban services with sub-second navigation data.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> High-speed geocoded endpoint caching with &lt;1.1s response latency.</li>
+                <li><i class="fa-solid fa-angle-right"></i> Dynamic Google Maps API integration with on-the-ground tourist utility.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Google Maps API</span>
+                <span>JavaScript</span>
+                <span>REST API</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('travel')">Case Study</button>
+                <a href="https://github.com/Dheeraj-dev916/AI-Travel-Buddy" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: AI Legal Assistant -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="ai">
+            <div class="project-img-box">
+              <img src="assets/images/legal_ai.jpg" alt="AI Legal Assistant Web App" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-file-contract"></i> 50-Page NLP</span>
+                <span class="tag-badge"><i class="fa-solid fa-shield-halved"></i> Risk Scoring</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('legal')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">LegalTech AI Platform</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">AI Legal Assistant</h3>
+              <p class="project-desc">
+                Full-stack intelligent legal document analysis application that parses, classifies, and summarizes complex contracts up to 50 pages with risk category scoring.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> Contextual NLP pipeline preserving cross-clause legal obligations.</li>
+                <li><i class="fa-solid fa-angle-right"></i> Scalable Flask RESTful API with conversational document Q&amp;A.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>NLP / AI</span>
+                <span>JavaScript</span>
+                <span>CSS3</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('legal')">Case Study</button>
+                <a href="https://github.com/Dheeraj-dev916/Legal_assistant" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Google Antigravity Hackathon Challenge -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="ai">
+            <div class="project-img-box">
+              <img src="assets/images/antigravity_hackathon.jpg" alt="Google Antigravity Hackathon Challenge" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-gears"></i> FastAPI</span>
+                <span class="tag-badge"><i class="fa-solid fa-microchip"></i> Text-to-Action</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('hackathon')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">Autonomous AI Orchestrator</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Antigravity Text-to-Action Workflow</h3>
+              <p class="project-desc">
+                Turns any unstructured document or dashboard into concrete simulated decisions using Google Antigravity as the orchestrator. FastAPI backend executes a 6-stage cognitive pipeline.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> 6-Stage Workflow: Planner &rarr; Content &rarr; Insight &rarr; Impact &rarr; Decision &rarr; Simulation.</li>
+                <li><i class="fa-solid fa-angle-right"></i> High-throughput FastAPI asynchronous endpoint architecture.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>Google Antigravity</span>
+                <span>AI Agents</span>
+                <span>Async IO</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('hackathon')">Case Study</button>
+                <a href="https://github.com/Dheeraj-dev916/hackethon_challenge_1" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: DSA Search Engine -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="sys">
+            <div class="project-img-box">
+              <img src="assets/images/dsa_search_engine.jpg" alt="DSA Search Engine" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-diagram-project"></i> Trie / BST</span>
+                <span class="tag-badge"><i class="fa-solid fa-stopwatch"></i> O(log n)</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('dsa_search')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">Data Structures &amp; Algorithms</span>
+                <span class="project-date">2025</span>
+              </div>
+              <h3 class="project-title">DSA Search &amp; Indexing Engine</h3>
+              <p class="project-desc">
+                High-efficiency search and inverted indexing engine demonstrating core computer science data structures including Trie trees, Binary Search Trees, and hash tables for instant prefix matching.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> Implemented Trie data structure for O(k) prefix matching and auto-completion.</li>
+                <li><i class="fa-solid fa-angle-right"></i> Real-time tree traversal visualizer comparing algorithmic complexities.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>JavaScript</span>
+                <span>Java DSA</span>
+                <span>Trie Indexing</span>
+                <span>Graph Theory</span>
+                <span>Algorithms</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('dsa_search')">Case Study</button>
+                <a href="https://github.com/Dheeraj-dev916/DSA_search_Engine" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Buy or Left -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="web">
+            <div class="project-img-box">
+              <img src="assets/images/buy_or_left.jpg" alt="Buy or Left Financial Advisor" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-wallet"></i> Fintech</span>
+                <span class="tag-badge"><i class="fa-solid fa-scale-balanced"></i> Decision AI</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('buy_or_left')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">Smart Consumer Analytics</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Buy or Left: Purchase Advisor</h3>
+              <p class="project-desc">
+                Smart financial decision engine that combats impulse buying by evaluating budget health, necessity quotients, and compound opportunity cost against index funds before purchasing.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> Predictive mathematical model projecting 12-month savings trajectory impact.</li>
+                <li><i class="fa-solid fa-angle-right"></i> Instant binary recommendation: "BUY" vs "PASS / LEAVE IT" with trade-off breakdown.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>Decision Logic</span>
+                <span>Financial Modeling</span>
+                <span>Data Analytics</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('buy_or_left')">Case Study</button>
+                <a href="https://github.com/Dheeraj-dev916/Buy-or-Left" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7: Multi-Threaded Chat App -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="sys">
+            <div class="project-img-box">
+              <img src="assets/images/chat_app.jpg" alt="Distributed Java Chat Application" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-brands fa-java"></i> Java Sockets</span>
+                <span class="tag-badge"><i class="fa-solid fa-network-wired"></i> Multi-Threaded</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('chat_app')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">Distributed Systems &amp; Concurrency</span>
+                <span class="project-date">2025</span>
+              </div>
+              <h3 class="project-title">Java Distributed Chat System</h3>
+              <p class="project-desc">
+                Robust client-server messaging architecture built from scratch in Java using Socket programming, multi-threading, synchronization locks, and network connection diagnostics.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> Concurrent client handling via dedicated worker threads and connection pools.</li>
+                <li><i class="fa-solid fa-angle-right"></i> Channel broadcasting, user presence detection, and diagnostic latency metrics.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Java</span>
+                <span>TCP/IP Sockets</span>
+                <span>Multi-Threading</span>
+                <span>OOP</span>
+                <span>Concurrency</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('chat_app')">Case Study</button>
+                <a href="https://github.com/Dheeraj-dev916/Chat_app" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8: Multi-Modal Evidence Review -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="ai">
+            <div class="project-img-box">
+              <img src="assets/images/multimodal_evidence.jpg" alt="Multi-Modal Evidence Review System" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-microscope"></i> Multi-Modal AI</span>
+                <span class="tag-badge"><i class="fa-solid fa-shield-virus"></i> Forensic Auth</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('evidence')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">Computer Vision &amp; Audio Forensics</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Multi-Modal Evidence Review</h3>
+              <p class="project-desc">
+                High-security forensic AI review system synchronizing computer vision object detection on video, audio frequency spectrogram analysis, and document OCR authenticity verification.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> Simultaneous timeline synchronization across video, audio, and documents.</li>
+                <li><i class="fa-solid fa-angle-right"></i> 98.4% authenticity confidence validation with deep-feature matching.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>Computer Vision</span>
+                <span>Spectrogram Audio</span>
+                <span>OCR</span>
+                <span>Multi-Modal AI</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('evidence')">Case Study</button>
+                <a href="https://github.com/Dheeraj-dev916/Multi_Modal_Evidence_Review_submission" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 9: Autodesk Maya 3D Game Design -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="3d">
+            <div class="project-img-box">
+              <img src="assets/images/maya_3d.jpg" alt="Autodesk Maya 3D Game Design" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-cube"></i> Hard-Surface</span>
+                <span class="tag-badge"><i class="fa-solid fa-gamepad"></i> Game Pipeline</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('maya')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">3D Modeling &amp; Environment</span>
+                <span class="project-date">2025 - 2026</span>
+              </div>
+              <h3 class="project-title">Sci-Fi Mecha &amp; 3D Assets</h3>
+              <p class="project-desc">
+                Production-ready 3D hard-surface modeling and optimized game asset generation in Autodesk Maya. Showcases precision polygon topology, UV mapping, and PBR texturing.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> Certified by Autodesk AU in 3D Game Design with Maya.</li>
+                <li><i class="fa-solid fa-angle-right"></i> CS-informed topology optimization for real-time rendering efficiency.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Autodesk Maya</span>
+                <span>3D Topology</span>
+                <span>PBR Texturing</span>
+                <span>UV Unwrapping</span>
+                <span>Game Design</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('maya')">Case Study</button>
+                <a href="#contact" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-images"></i> Inquire
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 10: Flowmingo AI Automation -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="ai">
+            <div class="project-img-box">
+              <img src="assets/images/flowmingo_ai.jpg" alt="Flowmingo AI Automation Workflows" class="project-img" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-robot"></i> AI Workflows</span>
+                <span class="tag-badge"><i class="fa-solid fa-chart-line"></i> B2B Pipeline</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('flowmingo')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">AI Agents &amp; Enterprise Solutions</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Flowmingo AI Workflow Engine</h3>
+              <p class="project-desc">
+                Strategic client discovery and technical demonstrations of autonomous AI research agents and workflow automation for B2B pipeline growth.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> Leveraged multi-step prompt chaining and automated market research agents.</li>
+                <li><i class="fa-solid fa-angle-right"></i> Balanced technical architecture breakdowns with high-converting client outreach.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>AI Agents</span>
+                <span>LLM Chaining</span>
+                <span>Workflow Automation</span>
+                <span>B2B Tech</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('flowmingo')">Case Study</button>
+                <a href="#contact" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Graphic Design & 3D Assets Section -->
+    <section class="section creative-section" id="creative">
+      <div class="container">
+        <div class="section-tag"><i class="fa-solid fa-cube"></i> Creative Studio &amp; 3D Pipeline</div>
+        <h2 class="section-title">Graphic Design &amp; <span class="gradient-text">3D Digital Assets</span></h2>
+        <p class="section-subtitle">
+          Where rigorous computer science engineering meets visual artistry. Explore production-grade 3D hard-surface assets, scalable UI/UX design systems, and corporate branding suites.
+        </p>
+
+        <!-- Creative Filters -->
+        <div class="creative-filters">
+          <button class="creative-filter-btn active" data-creative="all">All Creative (10)</button>
+          <button class="creative-filter-btn" data-creative="3d">3D Maya &amp; Assets (7)</button>
+          <button class="creative-filter-btn" data-creative="architecture">3D Architecture</button>
+          <button class="creative-filter-btn" data-creative="weapons">Hard-Surface &amp; Props</button>
+          <button class="creative-filter-btn" data-creative="aviation">Vehicles &amp; Aviation</button>
+          <button class="creative-filter-btn" data-creative="video">3D Video Reel</button>
+          <button class="creative-filter-btn" data-creative="uiux">UI/UX &amp; Figma</button>
+          <button class="creative-filter-btn" data-creative="branding">Brand Identity</button>
+        </div>
+
+        <div class="creative-grid">
+          <!-- Creative Card: 3D Video Turntable Reel -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="3d video">
+            <div class="creative-img-box" style="cursor: pointer;" onclick="openCreativeModal('video_turntable')">
+              <img src="assets/images/3d_assets/airplane_runway_main.jpg" alt="3D Turntable Video Showcase Reel" class="creative-img" loading="lazy">
+              <div class="creative-video-thumb-overlay">
+                <div class="video-play-btn-circle">
+                  <i class="fa-solid fa-play" style="margin-left: 3px;"></i>
+                </div>
+              </div>
+              <div class="creative-badges">
+                <span class="tag-badge" style="background: linear-gradient(135deg, var(--sunset-pink), var(--electric-purple)); color: #fff; border: none;">
+                  <i class="fa-solid fa-video"></i> 3D Video Reel
+                </span>
+                <span class="tag-badge"><i class="fa-solid fa-clock"></i> 0:12 HD</span>
+              </div>
+              <button class="quick-view-btn" onclick="event.stopPropagation(); openCreativeModal('video_turntable')">
+                <i class="fa-solid fa-play"></i> Watch Reel
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">3D Motion &amp; Turntable Reel</span>
+                <span class="creative-software">Autodesk Maya • 1080p MP4</span>
+              </div>
+              <h3 class="creative-title">3D Turntable &amp; Motion Animation Showcase Reel</h3>
+              <p class="creative-desc">
+                Cinematic 3D animation reel showcasing dynamic orbital camera tracking, realistic depth, lighting falloff, and multi-angle presentation of modeled 3D assets in continuous motion.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Format</span><span class="spec-val">1080p H.264</span></div>
+                <div class="spec-item"><span class="spec-label">Frame Rate</span><span class="spec-val">30 FPS Smooth</span></div>
+                <div class="spec-item"><span class="spec-label">Player</span><span class="spec-val">Interactive</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('video_turntable')">
+                  <i class="fa-solid fa-play"></i> Watch 3D Video Reel
+                </button>
+                <button class="btn btn-sm btn-outline" onclick="openCreativeModal('video_turntable')">
+                  <i class="fa-solid fa-expand"></i> Inspect Player
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative Card: Low-Poly Modern Cafe & Streetscape -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="3d architecture">
+            <div class="creative-img-box" style="cursor: pointer;" onclick="openCreativeModal('cafe_urban')">
+              <img src="assets/images/3d_assets/cafe_urban_main.jpg" alt="Low-Poly Modern Cafe and Streetscape Architecture" class="creative-img" loading="lazy">
+              <div class="creative-badges">
+                <span class="tag-badge"><i class="fa-solid fa-cube"></i> Maya 3D</span>
+                <span class="tag-badge"><i class="fa-solid fa-images"></i> 3 Renders</span>
+              </div>
+              <button class="quick-view-btn" onclick="event.stopPropagation(); openCreativeModal('cafe_urban')">
+                <i class="fa-solid fa-expand"></i> Inspect Asset
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">3D Urban Architecture</span>
+                <span class="creative-software">Autodesk Maya • Low-Poly</span>
+              </div>
+              <h3 class="creative-title">Modern Low-Poly Cafe &amp; Streetscape</h3>
+              <p class="creative-desc">
+                Stylized low-poly architectural environment featuring a corner cafe with red cantilever awnings, street roadway with dashed markings, pedestrian sidewalks, planters, and road signage.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Topology</span><span class="spec-val">Low-Poly SubD</span></div>
+                <div class="spec-item"><span class="spec-label">Shading</span><span class="spec-val">Baked PBR Palette</span></div>
+                <div class="spec-item"><span class="spec-label">Target</span><span class="spec-val">60 FPS Web/Mobile</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('cafe_urban')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View 3D Renders
+                </button>
+                <button class="btn btn-sm btn-outline" onclick="openCreativeModal('cafe_urban', 1)">
+                  <i class="fa-solid fa-camera"></i> Multi-Angle Views
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative Card: Tactical Desert Eagle Handgun -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="3d weapons props">
+            <div class="creative-img-box" style="cursor: pointer;" onclick="openCreativeModal('desert_eagle')">
+              <img src="assets/images/3d_assets/desert_eagle_main.jpg" alt="Tactical Desert Eagle Handgun 3D Model" class="creative-img" loading="lazy">
+              <div class="creative-badges">
+                <span class="tag-badge"><i class="fa-solid fa-crosshairs"></i> Weapon Topology</span>
+                <span class="tag-badge"><i class="fa-solid fa-images"></i> 4 Renders</span>
+              </div>
+              <button class="quick-view-btn" onclick="event.stopPropagation(); openCreativeModal('desert_eagle')">
+                <i class="fa-solid fa-expand"></i> Inspect Asset
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">Hard-Surface 3D Modeling</span>
+                <span class="creative-software">Autodesk Maya • SubD Flow</span>
+              </div>
+              <h3 class="creative-title">Tactical Desert Eagle Handgun (Hard-Surface Prop)</h3>
+              <p class="creative-desc">
+                High-precision polygon modeling of a semi-automatic tactical pistol with accurate mechanical proportions, slide serrations, safety lever, textured pistol grip plate, and tactical iron sights.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Polygon Flow</span><span class="spec-val">100% Clean Quads</span></div>
+                <div class="spec-item"><span class="spec-label">SubD Level</span><span class="spec-val">TurboSmooth Ready</span></div>
+                <div class="spec-item"><span class="spec-label">Hierarchy</span><span class="spec-val">Rig &amp; Animation Ready</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('desert_eagle')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View 3D Model
+                </button>
+                <button class="btn btn-sm btn-outline" onclick="openCreativeModal('desert_eagle', 1)">
+                  <i class="fa-solid fa-camera"></i> View Grip &amp; Angles
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative Card: Suburban Residential Blue Villa (Front Elevation) -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="3d architecture">
+            <div class="creative-img-box" style="cursor: pointer;" onclick="openCreativeModal('suburban_villa_front')">
+              <img src="assets/images/3d_assets/suburban_villa_front.jpg" alt="Suburban Residential Villa Front Elevation" class="creative-img" loading="lazy">
+              <div class="creative-badges">
+                <span class="tag-badge"><i class="fa-solid fa-house"></i> Arch-Vis</span>
+                <span class="tag-badge"><i class="fa-solid fa-images"></i> 3 Renders</span>
+              </div>
+              <button class="quick-view-btn" onclick="event.stopPropagation(); openCreativeModal('suburban_villa_front')">
+                <i class="fa-solid fa-expand"></i> Inspect Asset
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">Architectural Visualization</span>
+                <span class="creative-software">Autodesk Maya • Elevation</span>
+              </div>
+              <h3 class="creative-title">Suburban Two-Story Residence (Front Elevation)</h3>
+              <p class="creative-desc">
+                Contemporary residential architectural model featuring cobalt-blue siding, contrasting terra-cotta hipped roof eaves, covered wraparound timber porch, and white-framed sash windows.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Architecture</span><span class="spec-val">Two-Story Villa</span></div>
+                <div class="spec-item"><span class="spec-label">Roof Geometry</span><span class="spec-val">Hipped + Overhangs</span></div>
+                <div class="spec-item"><span class="spec-label">Details</span><span class="spec-val">Porch &amp; Railings</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('suburban_villa_front')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View Elevation Renders
+                </button>
+                <button class="btn btn-sm btn-outline" onclick="openCreativeModal('suburban_villa_front', 1)">
+                  <i class="fa-solid fa-camera"></i> Multi-Angle Views
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative Card: Suburban Villa & Landscaped Yard (Isometric Visualization) -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="3d architecture">
+            <div class="creative-img-box" style="cursor: pointer;" onclick="openCreativeModal('suburban_villa_isometric')">
+              <img src="assets/images/3d_assets/suburban_villa_isometric.jpg" alt="Suburban Villa with Landscaped Yard Isometric 3D" class="creative-img" loading="lazy">
+              <div class="creative-badges">
+                <span class="tag-badge"><i class="fa-solid fa-cubes"></i> Isometric 3D</span>
+                <span class="tag-badge"><i class="fa-solid fa-tree"></i> Yard &amp; Fence</span>
+              </div>
+              <button class="quick-view-btn" onclick="event.stopPropagation(); openCreativeModal('suburban_villa_isometric')">
+                <i class="fa-solid fa-expand"></i> Inspect Asset
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">Isometric 3D World-Building</span>
+                <span class="creative-software">Autodesk Maya • Isometric</span>
+              </div>
+              <h3 class="creative-title">Suburban Villa &amp; Landscaped Yard (Isometric)</h3>
+              <p class="creative-desc">
+                Isometric diorama visualization showcasing the full residence on an elevated lawn plot with boundary fencing, outdoor steps, and an extruded 3D typography name plate.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Camera</span><span class="spec-val">Isometric 30°</span></div>
+                <div class="spec-item"><span class="spec-label">Ground Terrain</span><span class="spec-val">Landscaped Lawn</span></div>
+                <div class="spec-item"><span class="spec-label">Custom Sign</span><span class="spec-val">3D Extruded Type</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('suburban_villa_isometric')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View Isometric Scene
+                </button>
+                <button class="btn btn-sm btn-outline" onclick="openCreativeModal('suburban_villa_isometric', 1)">
+                  <i class="fa-solid fa-camera"></i> Perspective Angles
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative Card: Commercial Airliner & Airport Control Tower -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="3d aviation">
+            <div class="creative-img-box" style="cursor: pointer;" onclick="openCreativeModal('airplane_runway')">
+              <img src="assets/images/3d_assets/airplane_runway_main.jpg" alt="Commercial Airliner and Airport ATC Tower" class="creative-img" loading="lazy">
+              <div class="creative-badges">
+                <span class="tag-badge"><i class="fa-solid fa-plane"></i> Aviation 3D</span>
+                <span class="tag-badge"><i class="fa-solid fa-images"></i> 3 Renders</span>
+              </div>
+              <button class="quick-view-btn" onclick="event.stopPropagation(); openCreativeModal('airplane_runway')">
+                <i class="fa-solid fa-expand"></i> Inspect Asset
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">Aviation &amp; Environment Assets</span>
+                <span class="creative-software">Autodesk Maya • Aerospace</span>
+              </div>
+              <h3 class="creative-title">Commercial Airliner &amp; Airport ATC Control Tower</h3>
+              <p class="creative-desc">
+                Passenger airliner on active tarmac runway with marked centerline stripes, dual wing-mounted turbofan engines, landing gear bogies, and an elevated air traffic control tower with cyan glass dome.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Aircraft Class</span><span class="spec-val">Commercial Airliner</span></div>
+                <div class="spec-item"><span class="spec-label">Structure</span><span class="spec-val">Elevated ATC Tower</span></div>
+                <div class="spec-item"><span class="spec-label">Environment</span><span class="spec-val">Marked Runway Tarmac</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('airplane_runway')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View Aircraft Model
+                </button>
+                <button class="btn btn-sm btn-outline" onclick="openCreativeModal('airplane_runway', 1)">
+                  <i class="fa-solid fa-camera"></i> Multi-Angle Views
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Creative Card 1: 3D Maya Hard-Surface Mecha -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="3d">
+            <div class="creative-img-box">
+              <img src="assets/images/maya_3d.jpg" alt="Autodesk Maya 3D Hard-Surface Topology and Render" class="creative-img" loading="lazy">
+              <div class="creative-badges">
+                <span class="tag-badge"><i class="fa-solid fa-cube"></i> Maya Certified</span>
+                <span class="tag-badge"><i class="fa-solid fa-draw-polygon"></i> Clean Topology</span>
+              </div>
+              <button class="quick-view-btn" onclick="openCreativeModal('maya_asset')">
+                <i class="fa-solid fa-expand"></i> Inspect Asset
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">3D Hard-Surface &amp; Game Design</span>
+                <span class="creative-software">Autodesk Maya</span>
+              </div>
+              <h3 class="creative-title">Sci-Fi Mecha &amp; Drone Asset Pipeline</h3>
+              <p class="creative-desc">
+                Production-ready 3D vehicle and autonomous drone model demonstrating split wireframe edge loop flow and photorealistic PBR metallic shader rendering with glowing emissive cores.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Topology</span><span class="spec-val">100% Quads SubD</span></div>
+                <div class="spec-item"><span class="spec-label">Textures</span><span class="spec-val">4K PBR Metallic</span></div>
+                <div class="spec-item"><span class="spec-label">Engine Ready</span><span class="spec-val">Low Draw Calls</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('maya_asset')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View Topology Details
+                </button>
+                <a href="#contact" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-file-arrow-down"></i> Request 3D Model
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative Card 2: Figma UI/UX Design System -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="uiux">
+            <div class="creative-img-box">
+              <img src="assets/images/figma_design_system.jpg" alt="Figma UI/UX Design System" class="creative-img" loading="lazy">
+              <div class="creative-badges">
+                <span class="tag-badge"><i class="fa-brands fa-figma"></i> Figma Master</span>
+                <span class="tag-badge"><i class="fa-solid fa-layer-group"></i> Design Tokens</span>
+              </div>
+              <button class="quick-view-btn" onclick="openCreativeModal('figma_system')">
+                <i class="fa-solid fa-expand"></i> Inspect System
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">UI/UX &amp; Design Architecture</span>
+                <span class="creative-software">Figma • Auto-Layout</span>
+              </div>
+              <h3 class="creative-title">Quantum Enterprise Design System</h3>
+              <p class="creative-desc">
+                Comprehensive multi-platform component architecture crafted with auto-layout variants, dark-mode semantic color tokens, glassmorphic card widgets, and linked prototype user flows.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Components</span><span class="spec-val">120+ Variants</span></div>
+                <div class="spec-item"><span class="spec-label">Tokens</span><span class="spec-val">Spacing &amp; Color</span></div>
+                <div class="spec-item"><span class="spec-label">Accessibility</span><span class="spec-val">WCAG AAA</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('figma_system')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View Design System
+                </button>
+                <a href="#contact" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-paper-plane"></i> UI Inquiries
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative Card 3: Brand Identity & Vector Typography -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="branding">
+            <div class="creative-img-box">
+              <img src="assets/images/brand_identity.jpg" alt="Neon Cyber Brand Identity and Vector Suite" class="creative-img" loading="lazy">
+              <div class="creative-badges">
+                <span class="tag-badge"><i class="fa-solid fa-pen-nib"></i> Illustrator</span>
+                <span class="tag-badge"><i class="fa-solid fa-swatchbook"></i> Brand Guide</span>
+              </div>
+              <button class="quick-view-btn" onclick="openCreativeModal('brand_identity')">
+                <i class="fa-solid fa-expand"></i> Inspect Branding
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">Visual Identity &amp; Print Suite</span>
+                <span class="creative-software">Adobe Illustrator • Photoshop</span>
+              </div>
+              <h3 class="creative-title">Neon Cyber Visual Identity &amp; Typography</h3>
+              <p class="creative-desc">
+                High-contrast tech branding suite comprising geometric vector logo marks, responsive typographic scale guides, curated neon hex swatches, and tactile UV-embossed stationery collateral.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Format</span><span class="spec-val">Vector SVG/EPS</span></div>
+                <div class="spec-item"><span class="spec-label">Palette</span><span class="spec-val">Pantone &amp; Hex</span></div>
+                <div class="spec-item"><span class="spec-label">Collateral</span><span class="spec-val">Business Cards &amp; Kit</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('brand_identity')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View Brand Guidelines
+                </button>
+                <a href="#contact" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-envelope"></i> Order Branding
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative Card 4: 3D Environment & Digital World-Building -->
+          <div class="creative-card glass-panel tilt-card" data-creative-cat="3d">
+            <div class="creative-img-box">
+              <img src="assets/images/hero_avatar.jpg" alt="3D Studio Lighting & Environment Composition" class="creative-img" loading="lazy">
+              <div class="creative-badges">
+                <span class="tag-badge"><i class="fa-solid fa-camera"></i> Volumetric Light</span>
+                <span class="tag-badge"><i class="fa-solid fa-cubes"></i> 3D Studio</span>
+              </div>
+              <button class="quick-view-btn" onclick="openCreativeModal('environment_3d')">
+                <i class="fa-solid fa-expand"></i> Inspect Scene
+              </button>
+            </div>
+            <div class="creative-body">
+              <div class="creative-meta">
+                <span class="creative-tag">3D Lighting &amp; Digital Compositing</span>
+                <span class="creative-software">Autodesk Maya • Octane</span>
+              </div>
+              <h3 class="creative-title">Cybernetic Laboratory &amp; Lighting Setup</h3>
+              <p class="creative-desc">
+                Atmospheric cybernetic studio environment featuring multi-point neon rim lighting, floating holographic UI projections, depth of field lens simulation, and camera composition.
+              </p>
+              <div class="creative-specs">
+                <div class="spec-item"><span class="spec-label">Renderer</span><span class="spec-val">Octane 8K PBR</span></div>
+                <div class="spec-item"><span class="spec-label">Lighting</span><span class="spec-val">3-Point + Volumetric</span></div>
+                <div class="spec-item"><span class="spec-label">Post-FX</span><span class="spec-val">Photoshop Comp</span></div>
+              </div>
+              <div class="creative-actions">
+                <button class="btn btn-sm btn-primary" onclick="openCreativeModal('environment_3d')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View Scene Breakdown
+                </button>
+                <a href="#contact" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-envelope"></i> Inquire Art
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- The Creative Lifecycle / Process Infographic -->
+        <div class="creative-process-banner glass-panel">
+          <div class="process-head">
+            <span class="process-tag"><i class="fa-solid fa-arrows-spin"></i> The Art Pipeline</span>
+            <h3>From Wireframe to Real-Time Render</h3>
+            <p>How I systematically bridge computer science optimization with aesthetic excellence:</p>
+          </div>
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="step-num">01</div>
+              <h4>Ideation &amp; Wireframes</h4>
+              <p>Figma layout wireframing, mood boards, color harmony selection, and mathematical grid alignment.</p>
+            </div>
+            <div class="process-step">
+              <div class="step-num">02</div>
+              <h4>SubD Modeling &amp; Topology</h4>
+              <p>Clean quad meshes in Autodesk Maya, edge loops around deformation points, and support loops.</p>
+            </div>
+            <div class="process-step">
+              <div class="step-num">03</div>
+              <h4>UV Unwrapping &amp; PBR Shading</h4>
+              <p>Non-stretching UV islands, normal/roughness/metallic map baking, and realistic emissive channels.</p>
+            </div>
+            <div class="process-step">
+              <div class="step-num">04</div>
+              <h4>Interactive Deployment</h4>
+              <p>Seamless export for real-time web engines, CSS3 micro-animations, and GPU draw call optimization.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Creative Software Arsenal Bar -->
+        <div class="software-arsenal-strip">
+          <span class="arsenal-label"><i class="fa-solid fa-palette"></i> Creative Suite Mastered:</span>
+          <div class="software-badges">
+            <span class="software-badge"><i class="fa-solid fa-cube"></i> Autodesk Maya (AU Certified)</span>
+            <span class="software-badge"><i class="fa-brands fa-figma"></i> Figma (UI/UX Systems)</span>
+            <span class="software-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Adobe Photoshop</span>
+            <span class="software-badge"><i class="fa-solid fa-pen-nib"></i> Adobe Illustrator</span>
+            <span class="software-badge"><i class="fa-solid fa-bezier-curve"></i> Modern CSS Micro-Animations</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-tag"><i class="fa-solid fa-briefcase"></i> Track Record</div>
+        <h2 class="section-title">Professional <span class="gradient-text">Experience</span></h2>
+
+        <div class="timeline">
+          <!-- Item 1: Flowmingo AI -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i class="fa-solid fa-circle-nodes"></i></div>
+            <div class="timeline-content glass-panel tilt-card">
+              <div class="timeline-date">June 2026 – Present</div>
+              <h3 class="timeline-role">Sales Partner (AI Workflow Solutions)</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building"></i> Flowmingo AI • Remote</div>
+              <p class="timeline-text">
+                Identified and engaged high-potential B2B enterprises to introduce Flowmingo.ai's automation and autonomous AI workflow solutions. Delivered technical product demonstrations, and qualified leads to accelerate sales pipeline.
+              </p>
+              <div class="timeline-tags">
+                <span>Autonomous AI Agents</span>
+                <span>Lead Qualification</span>
+                <span>Tech Solutions Demo</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Yasoob Consulting -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="timeline-content glass-panel tilt-card">
+              <div class="timeline-date">June 2026 – August 2026</div>
+              <h3 class="timeline-role">Student Intern</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building"></i> Yasoob Consulting • Karachi / Remote</div>
+              <p class="timeline-text">
+                Developed and customized responsive web layouts ensuring strict alignment with corporate branding guidelines and accessibility (WCAG) standards. Explored enterprise workflows by analyzing Microsoft Dynamics 365 integration touchpoints.
+              </p>
+              <div class="timeline-tags">
+                <span>Responsive Web</span>
+                <span>WCAG Accessibility</span>
+                <span>Microsoft Dynamics 365</span>
+                <span>Git Version Control</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Freelance Developer -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i class="fa-solid fa-code-branch"></i></div>
+            <div class="timeline-content glass-panel tilt-card">
+              <div class="timeline-date">Dec 2025 – Present</div>
+              <h3 class="timeline-role">Freelance Full-Stack Developer</h3>
+              <div class="timeline-company"><i class="fa-solid fa-terminal"></i> Independent Projects • Remote</div>
+              <p class="timeline-text">
+                Collaborated with distributed engineering teams to construct end-to-end feature modules. Translated Figma UI/UX wireframes into functional, accessible React components across full-stack applications.
+              </p>
+              <div class="timeline-tags">
+                <span>React.js</span>
+                <span>UI/UX Translation</span>
+                <span>Agile Workflows</span>
+                <span>Git/GitHub</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Deloitte Simulation -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i class="fa-solid fa-chart-pie"></i></div>
+            <div class="timeline-content glass-panel tilt-card">
+              <div class="timeline-date">2026</div>
+              <h3 class="timeline-role">Technology Job Simulation Participant</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building-columns"></i> Deloitte Australia • Virtual</div>
+              <p class="timeline-text">
+                Executed data analysis workflows, translated business requirements into concrete technical architectures, and crafted client-facing strategy recommendations for technology implementation.
+              </p>
+              <div class="timeline-tags">
+                <span>Data Analysis</span>
+                <span>Enterprise Strategy</span>
+                <span>Tech Consultation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Honors Section -->
+    <section class="section certs-section" id="certifications">
+      <div class="container">
+        <div class="section-tag"><i class="fa-solid fa-trophy"></i> Recognition & Credibility</div>
+        <h2 class="section-title">Certifications & <span class="gradient-text">Academic Honors</span></h2>
+
+        <div class="certs-grid">
+          <!-- Honor 1: Prime Minister's Laptop Scheme -->
+          <div class="cert-card glass-panel tilt-card highlight-honor">
+            <div class="cert-icon honor-gold"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="cert-body">
+              <span class="cert-badge">Academic Merit Honor</span>
+              <h3>Prime Minister's Laptop Scheme (PMYP)</h3>
+              <p class="cert-issuer">Government of Pakistan • Feb 2026</p>
+              <p class="cert-desc">Awarded competitively on high academic merit to top-performing computer science scholars.</p>
+            </div>
+          </div>
+
+          <!-- Honor 2: SEEF Scholarship -->
+          <div class="cert-card glass-panel tilt-card highlight-honor">
+            <div class="cert-icon honor-gold"><i class="fa-solid fa-medal"></i></div>
+            <div class="cert-body">
+              <span class="cert-badge">Merit Scholarship</span>
+              <h3>SEEF Scholarship Holder</h3>
+              <p class="cert-issuer">Sindh Educational Endowment Fund</p>
+              <p class="cert-desc">Prestigious merit-based financial award for continuing undergraduate studies at Sukkur IBA University.</p>
+            </div>
+          </div>
+
+          <!-- Cert 1: EF SET C1 Advanced -->
+          <div class="cert-card glass-panel tilt-card">
+            <div class="cert-icon"><i class="fa-solid fa-language"></i></div>
+            <div class="cert-body">
+              <span class="cert-badge">Language Proficiency</span>
+              <h3>EF SET English Certificate – C1 Advanced</h3>
+              <p class="cert-issuer">EF Standard English Test</p>
+              <p class="cert-desc">Demonstrated fluent professional communication, technical presentation, and collaboration proficiency.</p>
+            </div>
+          </div>
+
+          <!-- Cert 2: Microsoft Applied Skills -->
+          <div class="cert-card glass-panel tilt-card">
+            <div class="cert-icon"><i class="fa-solid fa-robot"></i></div>
+            <div class="cert-body">
+              <span class="cert-badge">Artificial Intelligence</span>
+              <h3>Microsoft Applied Skills: AI Research Agents</h3>
+              <p class="cert-issuer">Microsoft</p>
+              <p class="cert-desc">Trained in architecting autonomous AI research agents to aggregate, synthesize, and generate structured enterprise reports.</p>
+            </div>
+          </div>
+
+          <!-- Cert 3: 3D Game Design with Maya -->
+          <div class="cert-card glass-panel tilt-card">
+            <div class="cert-icon"><i class="fa-solid fa-cube"></i></div>
+            <div class="cert-body">
+              <span class="cert-badge">Autodesk Certified</span>
+              <h3>3D Game Design with Maya</h3>
+              <p class="cert-issuer">Autodesk (AU)</p>
+              <p class="cert-desc">Rigorous 3D asset modeling, real-time lighting, materials, and game engine asset export pipelines.</p>
+            </div>
+          </div>
+
+          <!-- Cert 4: Google Prompting & Data Analytics -->
+          <div class="cert-card glass-panel tilt-card">
+            <div class="cert-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <div class="cert-body">
+              <span class="cert-badge">Google Verified</span>
+              <h3>Google Prompting Essentials & Data Analytics</h3>
+              <p class="cert-issuer">Coursera / Google</p>
+              <p class="cert-desc">Specialized in prompt engineering techniques for LLMs and data-driven analytical decision making.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Interactive Terminal Section -->
+    <section class="section terminal-section" id="terminal">
+      <div class="container">
+        <div class="section-tag"><i class="fa-solid fa-terminal"></i> Interactive Shell</div>
+        <h2 class="section-title">Developer <span class="gradient-text">CLI Console</span></h2>
+        <p class="section-subtitle">Experience the portfolio from the terminal. Type <code>help</code> to view available commands.</p>
+
+        <div class="terminal-window glass-panel">
+          <div class="terminal-header">
+            <div class="terminal-buttons">
+              <span class="btn-term btn-close"></span>
+              <span class="btn-term btn-min"></span>
+              <span class="btn-term btn-max"></span>
+            </div>
+            <div class="terminal-title">dheeraj@sukkur-iba-cs:~ (bash)</div>
+            <div class="terminal-action-text"><i class="fa-solid fa-keyboard"></i> interactive</div>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <div class="terminal-line system-msg">Welcome to Dheeraj Kumar's Interactive Shell v2.4</div>
+            <div class="terminal-line system-msg">Type <span class="cmd-highlight">help</span> to list commands or <span class="cmd-highlight">skills</span>, <span class="cmd-highlight">projects</span>, <span class="cmd-highlight">contact</span>, <span class="cmd-highlight">clear</span>.</div>
+          </div>
+          <div class="terminal-input-line">
+            <span class="prompt-user">dheeraj@portfolio</span><span class="prompt-separator">:</span><span class="prompt-path">~</span><span class="prompt-char">$</span>
+            <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" placeholder="type 'help' and press Enter...">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-tag"><i class="fa-solid fa-envelope"></i> Let's Collaborate</div>
+        <h2 class="section-title">Ready to Build Something <span class="gradient-text">Extraordinary?</span></h2>
+        
+        <div class="contact-wrapper">
+          <!-- Contact Info -->
+          <div class="contact-card glass-panel tilt-card">
+            <h3>Get in Touch</h3>
+            <p>
+              I am actively seeking <strong>software engineering internships, full-stack developer roles, and high-impact AI/3D freelance projects</strong>. Reach out and let's discuss how my "Design + Code" toolkit can elevate your team.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:dheerajbirjani373@gmail.com" class="contact-val">dheerajbirjani373@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <span class="contact-label">Phone / WhatsApp</span>
+                  <a href="tel:+923043407541" class="contact-val">+92 304 3407541</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-val">Khairpur / Karachi, Sindh, Pakistan</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div>
+                  <span class="contact-label">University</span>
+                  <span class="contact-val">Sukkur IBA University (BS CS '27)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://linkedin.com/in/dheeraj-kumar-31966b375" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/Dheeraj-dev916" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="mailto:dheerajbirjani373@gmail.com" class="social-btn" aria-label="Send Email">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a href="https://wa.me/923043407541" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-box glass-panel">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; flex-wrap: wrap; gap: 12px;">
+              <h3 style="margin-bottom: 0;">Send a Direct Message</h3>
+              <a href="https://wa.me/923043407541" target="_blank" rel="noopener noreferrer" class="whatsapp-direct-pill" title="Chat directly with Dheeraj on WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+              </a>
+            </div>
+            <form id="contact-form" class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name">Your Name</label>
+                  <input type="text" id="form-name" required placeholder="e.g. John Doe">
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Your Email</label>
+                  <input type="email" id="form-email" required placeholder="e.g. john@company.com">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" required placeholder="Project Inquiry / Job Opportunity">
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" rows="5" required placeholder="Tell me about your project, timeline, or position..."></textarea>
+              </div>
+
+              <div class="contact-form-actions">
+                <button type="submit" id="form-submit-btn" class="btn btn-primary btn-glow" style="flex: 1;">
+                  <span id="btn-submit-text">Transmit Message Directly</span>
+                  <i class="fa-solid fa-paper-plane" id="btn-submit-icon"></i>
+                </button>
+                <button type="button" id="form-whatsapp-btn" class="btn btn-whatsapp" title="Send pre-filled message directly to Dheeraj's WhatsApp">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span>Send on WhatsApp</span>
+                </button>
+              </div>
+              <div id="form-status-msg" class="form-status-feedback"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <span class="logo-text font-mono">&lt;Dheeraj Kumar /&gt;</span>
+        <p>Merging Rigorous Software Logic with Creative 3D Visuals.</p>
+      </div>
+      <div class="footer-center">
+        <p>© 2026 Dheeraj Kumar. All rights reserved.</p>
+        <p class="footer-sub">Sukkur IBA University • SEEF Scholar • AI Solutions</p>
+      </div>
+      <div class="footer-right">
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal">
+    <div class="modal-card glass-panel">
+      <button class="modal-close" onclick="closeProjectModal()" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-body" id="modal-content">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Zoom Modal for 3D Renders -->
+  <div class="lightbox-modal" id="lightbox-modal" onclick="if(event.target === this) closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close zoom preview">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <img src="" alt="3D Render Fullscreen" class="lightbox-img" id="lightbox-img">
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
