@@ -3,15 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dheeraj Kumar | Software Engineer, AI Developer & 3D Designer</title>
-  <meta name="description" content="Portfolio of Dheeraj Kumar — Computer Science student at Sukkur IBA University, Full-Stack Developer, AI Solutions Specialist, and 3D Maya Artist. Bridging DSA with creative 3D design.">
-  <meta name="keywords" content="Dheeraj Kumar, Software Engineer, React, Flask, Python, Java DSA, Autodesk Maya, AI Travel Buddy, AI Legal Assistant, Portfolio">
+  <title>Dheeraj Kumar | Product Designer &amp; Full-Stack Web Developer</title>
+  <meta name="description" content="Portfolio of Dheeraj Kumar — Product Designer and Full-Stack Web Developer (CS @ Sukkur IBA University). Designing accessible Figma systems, WordPress &amp; React web apps, and AI-powered products.">
+  <meta name="keywords" content="Dheeraj Kumar, Product Designer, Full-Stack Web Developer, UI/UX, Figma, WordPress, React, Flask, Python, Portfolio">
   <meta name="author" content="Dheeraj Kumar">
 
   <!-- OpenGraph Meta Tags -->
-  <meta property="og:title" content="Dheeraj Kumar | Software Engineer & 3D Designer">
-  <meta property="og:description" content="Where Code Meets Creative 3D & UI Design. Explore projects in Full-Stack, AI, and 3D Modeling.">
+  <meta property="og:title" content="Dheeraj Kumar | Product Designer &amp; Full-Stack Web Developer">
+  <meta property="og:description" content="Product Designer and Full-Stack Web Developer crafting accessible web apps, Figma systems, and AI-powered products.">
   <meta property="og:type" content="website">
+
+  <!-- Google Analytics 4 (GA4): Replace [TODO: GA4 ID] with your Measurement ID (e.g. G-XXXXXXXXXX) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=[TODO: GA4 ID]"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '[TODO: GA4 ID]');
+  </script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +33,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="dark-mode">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <!-- Custom Glow Cursor -->
   <div class="cursor-dot" id="cursor-dot"></div>
   <div class="cursor-ring" id="cursor-ring"></div>
@@ -46,13 +56,13 @@
         <span class="logo-bracket">/&gt;</span>
       </a>
 
-      <nav class="nav-menu" id="nav-menu">
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
         <ul class="nav-links">
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#creative" class="nav-link">3D &amp; Design</a></li>
           <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#creative" class="nav-link">3D &amp; Design</a></li>
           <li><a href="#certifications" class="nav-link">Honors</a></li>
           <li><a href="#terminal" class="nav-link">Terminal</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
@@ -67,7 +77,7 @@
           <span>Let's Talk</span>
           <i class="fa-solid fa-paper-plane"></i>
         </a>
-        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-menu">
           <span></span>
           <span></span>
           <span></span>
@@ -76,7 +86,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <!-- Hero Section -->
     <section class="hero-section" id="hero">
       <div class="container hero-container">
@@ -94,9 +104,9 @@
           </h1>
 
           <p class="hero-description">
-            Computer Science scholar at <strong>Sukkur IBA University</strong> with a unique duality:
-            crafting the high-performance <em>"brains"</em> with <strong>Java (DSA), Python, React & Flask</strong>,
-            while shaping the visual <em>"beauty"</em> in <strong>Autodesk Maya 3D & UI/UX</strong>.
+            <strong>Product Designer &amp; Full-Stack Web Developer</strong> studying Computer Science at <strong>Sukkur IBA University</strong>.
+            I design accessible user flows in <strong>Figma</strong>, build responsive <strong>WordPress, React &amp; Flask</strong> web apps,
+            and integrate practical <strong>AI</strong> features—with <strong>3D Maya</strong> as a creative bonus.
           </p>
 
           <!-- Brains vs Beauty Interactive Duality Switch -->
@@ -136,7 +146,7 @@
               <i class="fa-brands fa-linkedin"></i>
               <span>LinkedIn</span>
             </a>
-            <a href="#contact" class="btn btn-outline">
+            <a href="assets/Dheeraj_Kumar_Resume.pdf" download="Dheeraj_Kumar_Resume.pdf" class="btn btn-outline">
               <i class="fa-solid fa-download"></i>
               <span>Get Resume</span>
             </a>
@@ -148,7 +158,7 @@
           <div class="hero-avatar-wrapper tilt-card" id="hero-card">
             <div class="avatar-glow-ring"></div>
             <div class="avatar-frame">
-              <img src="assets/images/hero_avatar.jpg" alt="Dheeraj Kumar - Software Engineer and 3D Designer" class="avatar-img" loading="eager">
+              <img src="assets/images/hero_avatar.jpg" alt="Dheeraj Kumar - Product Designer and Full-Stack Web Developer" class="avatar-img" width="400" height="400" loading="eager" fetchpriority="high">
               <div class="avatar-overlay"></div>
             </div>
 
@@ -170,10 +180,10 @@
             </div>
 
             <div class="floating-badge badge-top-right float-fast">
-              <div class="badge-icon glow-purple"><i class="fa-solid fa-cubes"></i></div>
+              <div class="badge-icon glow-purple"><i class="fa-solid fa-pen-ruler"></i></div>
               <div class="badge-text">
-                <span class="label">3D Specialist</span>
-                <span class="val">Autodesk Maya Certified</span>
+                <span class="label">Product &amp; UI/UX</span>
+                <span class="val">Figma &amp; Web Systems</span>
               </div>
             </div>
           </div>
@@ -184,7 +194,7 @@
       <div class="metrics-strip">
         <div class="container metrics-grid">
           <div class="metric-item">
-            <div class="metric-val" data-target="3.30" data-decimal="2">0.00</div>
+            <div class="metric-val" data-target="3.22" data-decimal="2">0.00</div>
             <div class="metric-label">Sukkur IBA CGPA</div>
           </div>
           <div class="metric-item">
@@ -210,39 +220,39 @@
     <!-- About Section -->
     <section class="section about-section" id="about">
       <div class="container">
-        <div class="section-tag"><i class="fa-solid fa-user-astronaut"></i> The Developer Identity</div>
-        <h2 class="section-title">Bridging High-Performance Code with <span class="gradient-text">Visual Artistry</span></h2>
+        <div class="section-tag"><i class="fa-solid fa-user-astronaut"></i> Product Designer &amp; Web Developer</div>
+        <h2 class="section-title">Bridging <span class="gradient-text">Human-Centered Design</span> with Full-Stack Code</h2>
         
         <div class="about-grid">
           <div class="about-card glass-panel tilt-card">
-            <div class="about-card-icon"><i class="fa-solid fa-brain"></i></div>
-            <h3>Why I am Different</h3>
+            <div class="about-card-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3>Product Design Meets Engineering</h3>
             <p>
-              Most engineers focus strictly on code, and most designers focus solely on aesthetics. <strong>I live at the intersection.</strong> 
+              Most engineers focus strictly on code, and most designers focus solely on aesthetics. <strong>I bridge both worlds.</strong>
             </p>
             <p>
-              With a disciplined foundation in <strong>Data Structures & Algorithms (DSA)</strong> in Java and C++, I build scalable, robust software architecture. Concurrently, with mastery in <strong>Autodesk Maya</strong>, <strong>Figma</strong>, and <strong>modern CSS</strong>, I craft user experiences that are visually breathtaking.
+              I design intuitive <strong>Figma</strong> interfaces and accessible user flows, then bring them to life with <strong>HTML/CSS/JS, WordPress, React, and Flask</strong>. My foundation in <strong>Data Structures &amp; Algorithms</strong> keeps my implementations clean and maintainable, with <strong>AI</strong> and <strong>3D Maya</strong> as creative multipliers.
             </p>
             <div class="card-pills">
-              <span><i class="fa-solid fa-check"></i> Algorithmic Rigor</span>
-              <span><i class="fa-solid fa-check"></i> 3D Topology & Assets</span>
-              <span><i class="fa-solid fa-check"></i> AI Agent Workflows</span>
+              <span><i class="fa-solid fa-check"></i> Figma &amp; UX Flows</span>
+              <span><i class="fa-solid fa-check"></i> Responsive &amp; WCAG</span>
+              <span><i class="fa-solid fa-check"></i> Full-Stack &amp; AI</span>
             </div>
           </div>
 
           <div class="about-card glass-panel tilt-card">
             <div class="about-card-icon"><i class="fa-solid fa-compass-drafting"></i></div>
-            <h3>My Tech Evolution</h3>
+            <h3>My Journey</h3>
             <p>
-              My journey sparked with a <strong>Diploma in Information Technology (DIT)</strong> in 2021 (graduating with 80%), building deep fundamentals in database systems, OOP, and computing infrastructure.
+              My path began with a <strong>Diploma in Information Technology (DIT)</strong> in 12/2022 (graduating with 80%), building strong fundamentals in web systems, databases, and computing.
             </p>
             <p>
-              Today, as a <strong>B.S. Computer Science student at Sukkur IBA University ('27)</strong>, I have expanded into autonomous AI systems at <strong>Flowmingo AI</strong>, corporate web solutions at <strong>Yasoob Consulting</strong>, and modern full-stack web applications.
+              Now a <strong>B.S. Computer Science student at Sukkur IBA University (expected 05/2027, GPA 3.22)</strong>, I serve as a <strong>Product Designer at Develop for Good (XRSI AgentTrust)</strong> (10/2026–present), worked as a <strong>Web Developer Intern at Yasoob Consulting</strong> (06/2026–08/2026, building 2 responsive, WCAG-aligned WordPress websites), and partner with <strong>Flowmingo AI</strong> (since 06/2026).
             </p>
             <div class="card-pills">
               <span><i class="fa-solid fa-award"></i> SEEF Scholarship</span>
-              <span><i class="fa-solid fa-laptop-code"></i> PM Laptop Recipient</span>
-              <span><i class="fa-solid fa-certificate"></i> C1 Advanced English</span>
+              <span><i class="fa-solid fa-laptop-code"></i> PM Laptop Scheme</span>
+              <span><i class="fa-solid fa-trophy"></i> Alibaba Cloud Finalist '26</span>
             </div>
           </div>
         </div>
@@ -323,7 +333,7 @@
             <div class="skill-info">
               <div class="skill-head">
                 <h4>Autodesk Maya</h4>
-                <span class="skill-level">Specialist</span>
+                <span class="skill-level">Proficient</span>
               </div>
               <p>3D Asset Modeling, Topology, UV Mapping, Game Design</p>
               <div class="skill-progress-bar"><div class="skill-fill" style="width: 89%"></div></div>
@@ -415,10 +425,64 @@
     <section class="section projects-section" id="projects">
       <div class="container">
         <div class="section-tag"><i class="fa-solid fa-flask"></i> Showcase</div>
-        <h2 class="section-title">Engineered Works & <span class="gradient-text">Interactive Projects</span></h2>
-        
+        <h2 class="section-title">Product Design, Live Web &amp; <span class="gradient-text">Selected Projects</span></h2>
+
+        <!-- Live Work: Websites I Built -->
+        <div class="live-work-block">
+          <div class="live-work-header">
+            <h3><i class="fa-solid fa-globe"></i> Websites I Built (Yasoob Consulting)</h3>
+            <p>Two responsive, WCAG-aligned WordPress websites designed and built during my Web Developer Internship (06/2026–08/2026), audited with Lighthouse and PageSpeed Insights.</p>
+          </div>
+          <div class="live-work-grid">
+            <article class="live-work-card glass-panel">
+              <div class="live-work-meta">
+                <span class="tag-badge">WordPress</span>
+                <span class="tag-badge">WCAG-Aligned</span>
+              </div>
+              <h4>Yasoob Consulting — Website 1</h4>
+              <p>Responsive corporate WordPress site built for clarity, mobile usability, and accessibility compliance.</p>
+              <span class="tag-badge"><i class="fa-solid fa-lock"></i> Client-Confidential (URL not shared publicly)</span>
+            </article>
+            <article class="live-work-card glass-panel">
+              <div class="live-work-meta">
+                <span class="tag-badge">WordPress</span>
+                <span class="tag-badge">Lighthouse &amp; PageSpeed</span>
+              </div>
+              <h4>Yasoob Consulting — Website 2</h4>
+              <p>Second responsive WordPress site structured for fast loading, clean navigation, and Git-tracked updates.</p>
+              <span class="tag-badge"><i class="fa-solid fa-lock"></i> Client-Confidential (URL not shared publicly)</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- UX Case Study: Develop for Good -->
+        <div class="case-study-block glass-panel">
+          <div class="case-study-header">
+            <span class="section-tag"><i class="fa-solid fa-pen-ruler"></i> UX Case Study</span>
+            <h3>Develop for Good — XRSI AgentTrust (10/2026 – Present)</h3>
+          </div>
+          <div class="case-study-grid">
+            <div class="case-study-item">
+              <h4>Problem</h4>
+              <p>An open-source AI trust and safety governance platform needed clear interfaces, user flows, and documentation so contributors and users could navigate governance workflows effectively.</p>
+            </div>
+            <div class="case-study-item">
+              <h4>My Role</h4>
+              <p>Product Designer — designing Figma interfaces and user flows, managing the GitHub repository and contributor workflows, and writing user guides, documentation, and governance playbooks.</p>
+            </div>
+            <div class="case-study-item">
+              <h4>What I Designed</h4>
+              <p>Figma interfaces, end-to-end user flows, and structured governance playbooks and user guides for the platform.</p>
+            </div>
+            <div class="case-study-item">
+              <h4>Outcome</h4>
+              <p>Established clear contributor workflows, repository structure, and governance documentation for the open-source platform.</p>
+            </div>
+          </div>
+        </div>
+
         <div class="project-filters">
-          <button class="proj-filter-btn active" data-proj="all">All Projects (10)</button>
+          <button class="proj-filter-btn active" data-proj="all">All Projects (11)</button>
           <button class="proj-filter-btn" data-proj="ai">AI & Machine Learning</button>
           <button class="proj-filter-btn" data-proj="web">Full-Stack & Web</button>
           <button class="proj-filter-btn" data-proj="sys">DSA & Core Systems</button>
@@ -467,10 +531,51 @@
             </div>
           </article>
 
-          <!-- Project 2: AI Travel Buddy -->
+          <!-- Project 2: AI Legal Assistant -->
           <article class="project-card glass-panel tilt-card" data-proj-cat="ai">
             <div class="project-img-box">
-              <img src="assets/images/travel_buddy.jpg" alt="AI Travel Buddy Application" class="project-img" loading="lazy">
+              <img src="assets/images/legal_ai.jpg" alt="AI Legal Assistant Web App" class="project-img" width="600" height="360" loading="lazy">
+              <div class="project-badges">
+                <span class="tag-badge"><i class="fa-solid fa-file-contract"></i> 50-Page NLP</span>
+                <span class="tag-badge"><i class="fa-solid fa-shield-halved"></i> Risk Scoring</span>
+              </div>
+              <button class="quick-view-btn" onclick="openProjectModal('legal')">
+                <i class="fa-solid fa-expand"></i> Deep Dive
+              </button>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-cat">LegalTech AI Platform</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">AI Legal Assistant</h3>
+              <p class="project-desc">
+                Full-stack intelligent legal document analysis application that parses, classifies, and summarizes complex contracts up to 50 pages with risk category scoring.
+              </p>
+              <ul class="project-highlights">
+                <li><i class="fa-solid fa-angle-right"></i> Contextual NLP pipeline preserving cross-clause legal obligations.</li>
+                <li><i class="fa-solid fa-angle-right"></i> Scalable Flask RESTful API with conversational document Q&amp;A.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>NLP / AI</span>
+                <span>JavaScript</span>
+                <span>CSS3</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('legal')">Case Study</button>
+                <a href="https://github.com/Dheeraj-dev916/Legal_assistant" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: AI Travel Buddy -->
+          <article class="project-card glass-panel tilt-card" data-proj-cat="ai">
+            <div class="project-img-box">
+              <img src="assets/images/travel_buddy.jpg" alt="AI Travel Buddy Application" class="project-img" width="600" height="360" loading="lazy">
               <div class="project-badges">
                 <span class="tag-badge"><i class="fa-solid fa-bolt"></i> &lt; 2s Latency</span>
                 <span class="tag-badge"><i class="fa-solid fa-map-location-dot"></i> Live Maps</span>
@@ -508,43 +613,39 @@
             </div>
           </article>
 
-          <!-- Project 3: AI Legal Assistant -->
+          <!-- Project 4: Cattle Disease Identification System (In Progress) -->
           <article class="project-card glass-panel tilt-card" data-proj-cat="ai">
             <div class="project-img-box">
-              <img src="assets/images/legal_ai.jpg" alt="AI Legal Assistant Web App" class="project-img" loading="lazy">
+              <img src="assets/images/multimodal_evidence.jpg" alt="Cattle Disease Identification System placeholder preview" class="project-img" width="600" height="360" loading="lazy">
               <div class="project-badges">
-                <span class="tag-badge"><i class="fa-solid fa-file-contract"></i> 50-Page NLP</span>
-                <span class="tag-badge"><i class="fa-solid fa-shield-halved"></i> Risk Scoring</span>
+                <span class="tag-badge"><i class="fa-solid fa-hourglass-half"></i> In Progress</span>
+                <span class="tag-badge"><i class="fa-solid fa-user-doctor"></i> Human-in-the-Loop</span>
               </div>
-              <button class="quick-view-btn" onclick="openProjectModal('legal')">
+              <button class="quick-view-btn" onclick="openProjectModal('cattle')">
                 <i class="fa-solid fa-expand"></i> Deep Dive
               </button>
             </div>
             <div class="project-content">
               <div class="project-meta">
-                <span class="project-cat">LegalTech AI Platform</span>
-                <span class="project-date">2026</span>
+                <span class="project-cat">Computer Vision &amp; Safety</span>
+                <span class="project-date">In Progress</span>
               </div>
-              <h3 class="project-title">AI Legal Assistant</h3>
+              <h3 class="project-title">Cattle Disease Identification System</h3>
               <p class="project-desc">
-                Full-stack intelligent legal document analysis application that parses, classifies, and summarizes complex contracts up to 50 pages with risk category scoring.
+                Computer vision screening system for livestock health with a human-in-the-loop veterinary verification workflow to ensure safe, accountable clinical decisions.
               </p>
               <ul class="project-highlights">
-                <li><i class="fa-solid fa-angle-right"></i> Contextual NLP pipeline preserving cross-clause legal obligations.</li>
-                <li><i class="fa-solid fa-angle-right"></i> Scalable Flask RESTful API with conversational document Q&amp;A.</li>
+                <li><i class="fa-solid fa-angle-right"></i> AI-assisted visual triage paired with mandatory veterinary review.</li>
+                <li><i class="fa-solid fa-angle-right"></i> Designed around safety-first UX for rural and clinical workflows.</li>
               </ul>
               <div class="tech-tags">
+                <span>Computer Vision</span>
                 <span>Python</span>
-                <span>Flask</span>
-                <span>NLP / AI</span>
-                <span>JavaScript</span>
-                <span>CSS3</span>
+                <span>Human-in-the-Loop</span>
+                <span>UX Design</span>
               </div>
               <div class="project-actions">
-                <button class="btn btn-sm btn-primary" onclick="openProjectModal('legal')">Case Study</button>
-                <a href="https://github.com/Dheeraj-dev916/Legal_assistant" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
-                  <i class="fa-brands fa-github"></i> GitHub
-                </a>
+                <button class="btn btn-sm btn-primary" onclick="openProjectModal('cattle')">Case Study</button>
               </div>
             </div>
           </article>
@@ -838,6 +939,90 @@
     </section>
 
     <!-- Graphic Design & 3D Assets Section -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-tag"><i class="fa-solid fa-briefcase"></i> Track Record</div>
+        <h2 class="section-title">Professional <span class="gradient-text">Experience</span></h2>
+
+        <div class="timeline">
+          <!-- Item 1: Develop for Good -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i class="fa-solid fa-pen-ruler"></i></div>
+            <div class="timeline-content glass-panel tilt-card">
+              <div class="timeline-date">10/2026 – Present</div>
+              <h3 class="timeline-role">Product Designer</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building"></i> Develop for Good (XRSI AgentTrust) • Remote</div>
+              <p class="timeline-text">
+                Designing Figma interfaces and user flows for an open-source AI trust and safety governance platform. Managing the GitHub repository and contributor workflows, and writing user guides, documentation, and governance playbooks.
+              </p>
+              <div class="timeline-tags">
+                <span>Figma</span>
+                <span>User Flows</span>
+                <span>GitHub Workflows</span>
+                <span>Documentation</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Yasoob Consulting -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="timeline-content glass-panel tilt-card">
+              <div class="timeline-date">06/2026 – 08/2026</div>
+              <h3 class="timeline-role">Web Developer Intern</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building"></i> Yasoob Consulting • Karachi / Remote</div>
+              <p class="timeline-text">
+                Designed and built 2 responsive, WCAG-aligned WordPress websites for the company. Used Lighthouse, PageSpeed Insights, and Git for performance and version control.
+              </p>
+              <div class="timeline-tags">
+                <span>WordPress</span>
+                <span>WCAG Accessibility</span>
+                <span>Lighthouse &amp; PageSpeed</span>
+                <span>Git</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Flowmingo AI -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i class="fa-solid fa-circle-nodes"></i></div>
+            <div class="timeline-content glass-panel tilt-card">
+              <div class="timeline-date">06/2026 – Present</div>
+              <h3 class="timeline-role">Sales Partner</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building"></i> Flowmingo AI • Remote</div>
+              <p class="timeline-text">
+                Partnering with Flowmingo AI to introduce autonomous AI workflow solutions to B2B teams, delivering product demonstrations and qualifying leads.
+              </p>
+              <div class="timeline-tags">
+                <span>AI Workflows</span>
+                <span>Product Demos</span>
+                <span>Client Outreach</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Freelance Developer -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i class="fa-solid fa-code-branch"></i></div>
+            <div class="timeline-content glass-panel tilt-card">
+              <div class="timeline-date">12/2025 – Present</div>
+              <h3 class="timeline-role">Freelance Developer</h3>
+              <div class="timeline-company"><i class="fa-solid fa-terminal"></i> Independent Projects • Remote</div>
+              <p class="timeline-text">
+                Turning Figma wireframes into accessible, responsive React components and front-end interfaces.
+              </p>
+              <div class="timeline-tags">
+                <span>React.js</span>
+                <span>Figma to Code</span>
+                <span>Accessible UI</span>
+                <span>Git/GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section creative-section" id="creative">
       <div class="container">
         <div class="section-tag"><i class="fa-solid fa-cube"></i> Creative Studio &amp; 3D Pipeline</div>
@@ -1146,9 +1331,9 @@
                 Comprehensive multi-platform component architecture crafted with auto-layout variants, dark-mode semantic color tokens, glassmorphic card widgets, and linked prototype user flows.
               </p>
               <div class="creative-specs">
-                <div class="spec-item"><span class="spec-label">Components</span><span class="spec-val">120+ Variants</span></div>
+                <div class="spec-item"><span class="spec-label">Components</span><span class="spec-val">Reusable Variants</span></div>
                 <div class="spec-item"><span class="spec-label">Tokens</span><span class="spec-val">Spacing &amp; Color</span></div>
-                <div class="spec-item"><span class="spec-label">Accessibility</span><span class="spec-val">WCAG AAA</span></div>
+                <div class="spec-item"><span class="spec-label">Accessibility</span><span class="spec-val">WCAG 2.1 AA</span></div>
               </div>
               <div class="creative-actions">
                 <button class="btn btn-sm btn-primary" onclick="openCreativeModal('figma_system')">
@@ -1220,7 +1405,7 @@
                 Atmospheric cybernetic studio environment featuring multi-point neon rim lighting, floating holographic UI projections, depth of field lens simulation, and camera composition.
               </p>
               <div class="creative-specs">
-                <div class="spec-item"><span class="spec-label">Renderer</span><span class="spec-val">Octane 8K PBR</span></div>
+                <div class="spec-item"><span class="spec-label">Renderer</span><span class="spec-val">PBR Materials</span></div>
                 <div class="spec-item"><span class="spec-label">Lighting</span><span class="spec-val">3-Point + Volumetric</span></div>
                 <div class="spec-item"><span class="spec-label">Post-FX</span><span class="spec-val">Photoshop Comp</span></div>
               </div>
@@ -1282,88 +1467,7 @@
     </section>
 
     <!-- Experience Timeline Section -->
-    <section class="section experience-section" id="experience">
-      <div class="container">
-        <div class="section-tag"><i class="fa-solid fa-briefcase"></i> Track Record</div>
-        <h2 class="section-title">Professional <span class="gradient-text">Experience</span></h2>
-
-        <div class="timeline">
-          <!-- Item 1: Flowmingo AI -->
-          <div class="timeline-item">
-            <div class="timeline-dot"><i class="fa-solid fa-circle-nodes"></i></div>
-            <div class="timeline-content glass-panel tilt-card">
-              <div class="timeline-date">June 2026 – Present</div>
-              <h3 class="timeline-role">Sales Partner (AI Workflow Solutions)</h3>
-              <div class="timeline-company"><i class="fa-solid fa-building"></i> Flowmingo AI • Remote</div>
-              <p class="timeline-text">
-                Identified and engaged high-potential B2B enterprises to introduce Flowmingo.ai's automation and autonomous AI workflow solutions. Delivered technical product demonstrations, and qualified leads to accelerate sales pipeline.
-              </p>
-              <div class="timeline-tags">
-                <span>Autonomous AI Agents</span>
-                <span>Lead Qualification</span>
-                <span>Tech Solutions Demo</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Item 2: Yasoob Consulting -->
-          <div class="timeline-item">
-            <div class="timeline-dot"><i class="fa-solid fa-laptop-code"></i></div>
-            <div class="timeline-content glass-panel tilt-card">
-              <div class="timeline-date">June 2026 – August 2026</div>
-              <h3 class="timeline-role">Student Intern</h3>
-              <div class="timeline-company"><i class="fa-solid fa-building"></i> Yasoob Consulting • Karachi / Remote</div>
-              <p class="timeline-text">
-                Developed and customized responsive web layouts ensuring strict alignment with corporate branding guidelines and accessibility (WCAG) standards. Explored enterprise workflows by analyzing Microsoft Dynamics 365 integration touchpoints.
-              </p>
-              <div class="timeline-tags">
-                <span>Responsive Web</span>
-                <span>WCAG Accessibility</span>
-                <span>Microsoft Dynamics 365</span>
-                <span>Git Version Control</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Item 3: Freelance Developer -->
-          <div class="timeline-item">
-            <div class="timeline-dot"><i class="fa-solid fa-code-branch"></i></div>
-            <div class="timeline-content glass-panel tilt-card">
-              <div class="timeline-date">Dec 2025 – Present</div>
-              <h3 class="timeline-role">Freelance Full-Stack Developer</h3>
-              <div class="timeline-company"><i class="fa-solid fa-terminal"></i> Independent Projects • Remote</div>
-              <p class="timeline-text">
-                Collaborated with distributed engineering teams to construct end-to-end feature modules. Translated Figma UI/UX wireframes into functional, accessible React components across full-stack applications.
-              </p>
-              <div class="timeline-tags">
-                <span>React.js</span>
-                <span>UI/UX Translation</span>
-                <span>Agile Workflows</span>
-                <span>Git/GitHub</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Item 4: Deloitte Simulation -->
-          <div class="timeline-item">
-            <div class="timeline-dot"><i class="fa-solid fa-chart-pie"></i></div>
-            <div class="timeline-content glass-panel tilt-card">
-              <div class="timeline-date">2026</div>
-              <h3 class="timeline-role">Technology Job Simulation Participant</h3>
-              <div class="timeline-company"><i class="fa-solid fa-building-columns"></i> Deloitte Australia • Virtual</div>
-              <p class="timeline-text">
-                Executed data analysis workflows, translated business requirements into concrete technical architectures, and crafted client-facing strategy recommendations for technology implementation.
-              </p>
-              <div class="timeline-tags">
-                <span>Data Analysis</span>
-                <span>Enterprise Strategy</span>
-                <span>Tech Consultation</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- Certifications & Honors Section -->
     <section class="section certs-section" id="certifications">
@@ -1574,7 +1678,7 @@
                   <span>Send on WhatsApp</span>
                 </button>
               </div>
-              <div id="form-status-msg" class="form-status-feedback"></div>
+              <div id="form-status-msg" class="form-status-feedback" role="status" aria-live="polite"></div>
             </form>
           </div>
         </div>
@@ -1587,11 +1691,11 @@
     <div class="container footer-container">
       <div class="footer-left">
         <span class="logo-text font-mono">&lt;Dheeraj Kumar /&gt;</span>
-        <p>Merging Rigorous Software Logic with Creative 3D Visuals.</p>
+        <p>Product Designer &amp; Full-Stack Web Developer.</p>
       </div>
       <div class="footer-center">
         <p>© 2026 Dheeraj Kumar. All rights reserved.</p>
-        <p class="footer-sub">Sukkur IBA University • SEEF Scholar • AI Solutions</p>
+        <p class="footer-sub">Sukkur IBA University • SEEF Scholar • Web &amp; UX</p>
       </div>
       <div class="footer-right">
         <a href="#hero" class="back-to-top" aria-label="Back to top">
@@ -1602,7 +1706,7 @@
   </footer>
 
   <!-- Project Detail Modal -->
-  <div class="modal-backdrop" id="project-modal">
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-label="Project Details">
     <div class="modal-card glass-panel">
       <button class="modal-close" onclick="closeProjectModal()" aria-label="Close modal">
         <i class="fa-solid fa-xmark"></i>
@@ -1614,7 +1718,7 @@
   </div>
 
   <!-- Lightbox Zoom Modal for 3D Renders -->
-  <div class="lightbox-modal" id="lightbox-modal" onclick="if(event.target === this) closeLightbox()">
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image Preview" onclick="if(event.target === this) closeLightbox()">
     <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close zoom preview">
       <i class="fa-solid fa-xmark"></i>
     </button>
@@ -1625,6 +1729,6 @@
   <div class="toast-container" id="toast-container"></div>
 
   <!-- JavaScript -->
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
