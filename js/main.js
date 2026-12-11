@@ -172,11 +172,11 @@ function initTypewriter() {
   if (!el) return;
 
   const phrases = [
-    "Java Data Structures & High-Speed REST APIs",
-    "3D Autodesk Maya Game-Ready Assets",
-    "Autonomous AI Agents & LLM Pipelines",
-    "Responsive React & Full-Stack Architectures",
-    "Interactive Digital Worlds & Modern UI/UX"
+    "Accessible, Responsive Web Experiences",
+    "Figma Interfaces & Product Design",
+    "WordPress & React Front-Ends",
+    "Full-Stack Apps with REST APIs",
+    "Autonomous AI Agents & LLM Pipelines"
   ];
 
   let phraseIndex = 0;
@@ -227,7 +227,7 @@ function initDualitySwitch() {
     <div class="duality-badge-list brains-view animate-fade">
       <span class="badge"><i class="fa-brands fa-java"></i> Java (DSA)</span>
       <span class="badge"><i class="fa-brands fa-python"></i> Python & Flask</span>
-      <span class="badge"><i class="fa-solid fa-robot"></i> AI Research Agents</span>
+      <span class="badge"><i class="fa-brands fa-react"></i> React & WordPress</span>
       <span class="badge"><i class="fa-solid fa-database"></i> SQL / MongoDB</span>
       <span class="badge"><i class="fa-solid fa-gauge-high"></i> REST APIs &lt;2s</span>
       <span class="badge"><i class="fa-solid fa-shield-halved"></i> Unit Testing (Jest/PyTest)</span>
@@ -236,9 +236,10 @@ function initDualitySwitch() {
 
   const beautyHTML = `
     <div class="duality-badge-list beauty-view animate-fade">
+      <span class="badge" style="border-color: var(--electric-purple);"><i class="fa-brands fa-figma"></i> Product Design & Figma</span>
+      <span class="badge" style="border-color: var(--sunset-pink);"><i class="fa-solid fa-universal-access"></i> WCAG Accessibility</span>
+      <span class="badge" style="border-color: var(--electric-purple);"><i class="fa-solid fa-mobile-screen"></i> Responsive Design</span>
       <span class="badge" style="border-color: var(--sunset-pink);"><i class="fa-solid fa-cube"></i> Autodesk Maya 3D</span>
-      <span class="badge" style="border-color: var(--electric-purple);"><i class="fa-brands fa-figma"></i> UI/UX & Wireframing</span>
-      <span class="badge" style="border-color: var(--sunset-pink);"><i class="fa-solid fa-palette"></i> PBR Texturing & Topology</span>
       <span class="badge" style="border-color: var(--electric-purple);"><i class="fa-solid fa-wand-magic-sparkles"></i> Adobe Photoshop & Illustrator</span>
       <span class="badge" style="border-color: var(--sunset-pink);"><i class="fa-solid fa-bezier-curve"></i> Modern CSS Micro-Animations</span>
     </div>
@@ -276,10 +277,12 @@ function initNavigation() {
   const sections = document.querySelectorAll('section[id]');
 
   window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-      navbar.classList.add('scrolled');
-    } else {
-      navbar.classList.remove('scrolled');
+    if (navbar) {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
     }
 
     // ScrollSpy active link
@@ -483,16 +486,16 @@ Available commands:
   <span class="cmd-highlight">clear</span>      - Clear terminal screen
     `,
     about: `
-Dheeraj Kumar | Software Engineer & 3D Designer
-CS Student @ Sukkur IBA University ('27) | Current GPA: 3.30
+Dheeraj Kumar | Product Designer & Full-Stack Developer
+CS Student @ Sukkur IBA University ('27) | Current GPA: 3.22
 Distinction in DIT (80%) | SEEF Scholarship & PM Laptop Scheme Recipient.
-"I bridge the computational brains of Java/Python with the visual beauty of Maya 3D & modern Web."
+"I design and build accessible, responsive web experiences, from Figma to production."
     `,
     skills: `
 • Languages: Java (DSA), Python, JavaScript (ES6+), C, C++, Dart, SQL, NoSQL
-• Web / Full-Stack: React.js, Flask RESTful APIs, Node.js, HTML5/CSS3
-• 3D & Creative: Autodesk Maya (Topology, PBR, Asset Pipeline), Figma, Photoshop
-• Tools / Practices: Git/GitHub, Linux, Jest, PyTest, WCAG Accessibility, AI Prompting
+• Web / Full-Stack: WordPress, React.js, HTML5/CSS3, Flask RESTful APIs, Node.js
+• Design: Figma, Responsive Design, WCAG Accessibility, Autodesk Maya, Photoshop
+• Tools / Practices: Git/GitHub, Linux, Lighthouse, Jest, PyTest, AI Prompting
     `,
     projects: `
 <span class="cmd-highlight">FEATURED GITHUB & PRODUCTION REPOSITORIES:</span>
@@ -516,10 +519,17 @@ Distinction in DIT (80%) | SEEF Scholarship & PM Laptop Scheme Recipient.
 10. <span class="cmd-highlight">Flowmingo AI Engine</span>: Autonomous enterprise research agents & B2B automation.
     `,
     experience: `
-• Sales Partner @ Flowmingo AI (June 2026 - Present)
-• Student Intern @ Yasoob Consulting (June 2026 - August 2026)
-• Freelance Developer @ Independent Projects (Dec 2025 - Present)
-• Technology Job Simulation @ Deloitte Australia (2026)
+• <span class="cmd-highlight">Product Designer</span> @ Develop for Good, XRSI AgentTrust (Oct 2026 - Present)
+    Figma interfaces and user flows for an open-source AI trust and safety
+    governance platform. Manage the GitHub repository and write user guides,
+    technical documentation and governance playbooks for non-technical users.
+• <span class="cmd-highlight">Web Developer Intern</span> @ Yasoob Consulting (June 2026 - August 2026)
+    Designed and built 2 responsive, WCAG-aligned WordPress websites.
+    Optimized performance with Lighthouse and PageSpeed Insights.
+• <span class="cmd-highlight">Freelance Developer</span> @ Independent Projects (Dec 2025 - Present)
+    Turned UI/UX wireframes into accessible React components.
+• <span class="cmd-highlight">Sales Partner</span> @ Flowmingo AI (June 2026 - Present)
+• <span class="cmd-highlight">Technology Job Simulation</span> @ Deloitte Australia (2026)
     `,
     honors: `
 • Prime Minister's Laptop Scheme (PMYP) - Academic Merit Award (Feb 2026)
@@ -540,15 +550,17 @@ Distinction in DIT (80%) | SEEF Scholarship & PM Laptop Scheme Recipient.
 
   input.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
-      const val = input.value.trim().toLowerCase();
+      const rawVal = input.value.trim();
+      const val = rawVal.toLowerCase();
       input.value = '';
 
       if (!val) return;
 
-      // Print user input line
+      // Print user input line (typed text is inserted as plain text, never as HTML)
       const userLine = document.createElement('div');
       userLine.className = 'terminal-line';
-      userLine.innerHTML = `<span class="prompt-user">dheeraj@portfolio</span><span class="prompt-separator">:</span><span class="prompt-path">~</span><span class="prompt-char">$</span> ${val}`;
+      userLine.innerHTML = `<span class="prompt-user">dheeraj@portfolio</span><span class="prompt-separator">:</span><span class="prompt-path">~</span><span class="prompt-char">$</span> `;
+      userLine.appendChild(document.createTextNode(rawVal));
       body.appendChild(userLine);
 
       triggerBlip(620);
@@ -561,10 +573,18 @@ Distinction in DIT (80%) | SEEF Scholarship & PM Laptop Scheme Recipient.
       const resLine = document.createElement('div');
       resLine.className = 'terminal-line';
 
-      if (commands[val]) {
+      if (Object.prototype.hasOwnProperty.call(commands, val)) {
         resLine.innerHTML = commands[val];
       } else {
-        resLine.innerHTML = `<span style="color: #ff5f56;">Command not found: '${val}'. Type <span class="cmd-highlight">help</span> for valid commands.</span>`;
+        const errSpan = document.createElement('span');
+        errSpan.style.color = '#ff5f56';
+        errSpan.appendChild(document.createTextNode(`Command not found: '${rawVal}'. Type `));
+        const helpSpan = document.createElement('span');
+        helpSpan.className = 'cmd-highlight';
+        helpSpan.textContent = 'help';
+        errSpan.appendChild(helpSpan);
+        errSpan.appendChild(document.createTextNode(' for valid commands.'));
+        resLine.appendChild(errSpan);
       }
 
       body.appendChild(resLine);
@@ -1352,14 +1372,14 @@ function initContactForm() {
     const message = document.getElementById('form-message').value.trim();
 
     if (!name || !email || !message) {
-      showToast('⚠️ Please fill in all required fields.', 'error');
+      showToast('Please fill in all required fields.', 'error');
       return;
     }
 
     // Set interactive loading state
     if (submitBtn) {
       submitBtn.disabled = true;
-      if (btnText) btnText.textContent = 'Transmitting Directly...';
+      if (btnText) btnText.textContent = 'Sending...';
       if (btnIcon) btnIcon.className = 'fa-solid fa-spinner fa-spin';
     }
     triggerBlip(880);
@@ -1374,7 +1394,7 @@ function initContactForm() {
         body: JSON.stringify({
           name: name,
           email: email,
-          _subject: `Portfolio Transmission from ${name}: ${subject || 'New Message'}`,
+          _subject: `Portfolio Message from ${name}: ${subject || 'New Message'}`,
           message: message,
           _template: 'table',
           _captcha: 'false'
@@ -1384,14 +1404,22 @@ function initContactForm() {
       const data = await response.json().catch(() => null);
 
       if (response.ok || (data && (data.success === 'true' || data.success === true))) {
-        showToast(`🚀 Thank you, ${name}! Your message was delivered directly to Dheeraj.`, 'success');
+        showToast(`Thank you, ${name}! Your message was sent.`, 'success');
         if (statusMsg) {
           statusMsg.className = 'form-status-feedback success';
-          statusMsg.innerHTML = `
-            <strong><i class="fa-solid fa-circle-check"></i> Message Delivered Directly!</strong><br>
-            Your inquiry was sent straight to Dheeraj's personal inbox (<strong>dheerajbirjani373@gmail.com</strong>).<br>
-            <span style="font-size: 0.85rem; margin-top: 6px; display: inline-block;">Want an instant live reply? <a href="https://wa.me/923043407541?text=${encodeURIComponent(`Hi Dheeraj, this is ${name} (${email}). I just sent you a message about: ${subject}`)}" target="_blank" style="color: #25d366; font-weight: 700; text-decoration: underline;">Continue on WhatsApp</a></span>
-          `;
+          statusMsg.innerHTML = '';
+          const strong = document.createElement('strong');
+          strong.innerHTML = '<i class="fa-solid fa-circle-check"></i> Message sent!';
+          statusMsg.appendChild(strong);
+          statusMsg.appendChild(document.createElement('br'));
+          statusMsg.appendChild(document.createTextNode('Thanks for reaching out. I will reply as soon as I can. '));
+          const wa = document.createElement('a');
+          wa.href = `https://wa.me/923043407541?text=${encodeURIComponent(`Hi Dheeraj, this is ${name} (${email}). I just sent you a message about: ${subject}`)}`;
+          wa.target = '_blank';
+          wa.rel = 'noopener noreferrer';
+          wa.style.cssText = 'color: #25d366; font-weight: 700; text-decoration: underline;';
+          wa.textContent = 'Want a faster reply? Continue on WhatsApp';
+          statusMsg.appendChild(wa);
         }
         form.reset();
       } else {
@@ -1402,20 +1430,31 @@ function initContactForm() {
     } finally {
       if (submitBtn) {
         submitBtn.disabled = false;
-        if (btnText) btnText.textContent = 'Transmit Message Directly';
+        if (btnText) btnText.textContent = 'Send Message';
         if (btnIcon) btnIcon.className = 'fa-solid fa-paper-plane';
       }
     }
   });
 
+  // Honest fallback: tells the visitor the automatic send failed and opens their email app.
   function fallbackTransmission(name, email, subject, message) {
-    showToast(`🚀 Routing direct dispatch to Dheeraj's inbox...`, 'success');
+    showToast('Could not send automatically. Opening your email app instead.', 'error');
     if (statusMsg) {
-      statusMsg.className = 'form-status-feedback success';
-      statusMsg.innerHTML = `
-        <strong><i class="fa-solid fa-envelope"></i> Message Dispatched!</strong><br>
-        Direct transmission routed to <strong>dheerajbirjani373@gmail.com</strong>. You can also <a href="https://wa.me/923043407541?text=${encodeURIComponent(`Hi Dheeraj, this is ${name} (${email}). Message: ${message}`)}" target="_blank" style="color: #25d366; font-weight: 700; text-decoration: underline;">chat directly on WhatsApp</a>.
-      `;
+      statusMsg.className = 'form-status-feedback error';
+      statusMsg.innerHTML = '';
+      statusMsg.appendChild(document.createTextNode("Couldn't send automatically. Please email "));
+      const strong = document.createElement('strong');
+      strong.textContent = 'dheerajbirjani373@gmail.com';
+      statusMsg.appendChild(strong);
+      statusMsg.appendChild(document.createTextNode(' or '));
+      const wa = document.createElement('a');
+      wa.href = `https://wa.me/923043407541?text=${encodeURIComponent(`Hi Dheeraj, this is ${name} (${email}). Message: ${message}`)}`;
+      wa.target = '_blank';
+      wa.rel = 'noopener noreferrer';
+      wa.style.cssText = 'color: #25d366; font-weight: 700; text-decoration: underline;';
+      wa.textContent = 'message me on WhatsApp';
+      statusMsg.appendChild(wa);
+      statusMsg.appendChild(document.createTextNode('.'));
     }
     const mailtoLink = `mailto:dheerajbirjani373@gmail.com?subject=${encodeURIComponent(
       subject || 'Inquiry from Portfolio'
@@ -1432,7 +1471,21 @@ function showToast(msg, type = 'success') {
 
   const toast = document.createElement('div');
   toast.className = 'toast';
-  toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color: var(--neon-cyan);"></i> <span>${msg}</span>`;
+
+  const icon = document.createElement('i');
+  if (type === 'error') {
+    icon.className = 'fa-solid fa-circle-exclamation';
+    icon.style.color = '#ff5f56';
+  } else {
+    icon.className = 'fa-solid fa-circle-check';
+    icon.style.color = 'var(--neon-cyan)';
+  }
+  const text = document.createElement('span');
+  text.textContent = msg;
+
+  toast.appendChild(icon);
+  toast.appendChild(document.createTextNode(' '));
+  toast.appendChild(text);
 
   container.appendChild(toast);
 
@@ -1446,20 +1499,25 @@ function showToast(msg, type = 'success') {
 
 /* ==========================================================================
    13. Web Audio Synthesizer (Micro Sci-Fi SFX)
+   Sound is OFF by default so recruiters aren't surprised by beeps.
+   Visitors can turn it on with the sound toggle.
    ========================================================================== */
 let audioCtx = null;
-let soundEnabled = true;
+let soundEnabled = false;
 
 function initAudioSynthesizer() {
   const toggle = document.getElementById('sound-toggle');
   if (!toggle) return;
+
+  // Match the button icon to the default (muted) state
+  toggle.innerHTML = '<i class="fa-solid fa-volume-xmark" style="color: var(--sunset-pink);"></i>';
 
   toggle.addEventListener('click', () => {
     soundEnabled = !soundEnabled;
     toggle.innerHTML = soundEnabled
       ? '<i class="fa-solid fa-volume-high"></i>'
       : '<i class="fa-solid fa-volume-xmark" style="color: var(--sunset-pink);"></i>';
-    showToast(soundEnabled ? '🔊 Sound effects enabled.' : '🔇 Sound effects muted.');
+    showToast(soundEnabled ? 'Sound effects enabled.' : 'Sound effects muted.');
     if (soundEnabled) triggerBlip(600);
   });
 }
